@@ -1,0 +1,11 @@
+# tfp_mot_fdw extension
+# Stub FDW for F016 harness. Renamed from the original `mot_fdw`
+# (F006 plan) to `tfp_mot_fdw` because the openGauss kernel has
+# pre-baked pg_proc rows for `mot_fdw_handler` /
+# `mot_fdw_validator` that crash the runtime loader in this
+# test env. See test/integration/tfp_mot_fdw.cpp header for
+# full rationale.
+comment = 'no-op FDW stub for tfp_mot harness'
+default_version = '1.0'
+module_pathname = '$libdir/tfp_mot_fdw'
+relocatable = true
