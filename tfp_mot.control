@@ -1,0 +1,6 @@
+# tfp_mot extension
+comment = 'TimeFluxPlus MOT mirror manager (read-routing + write-fanout)'
+default_version = '1.0'
+module_pathname = '$libdir/tfp_mot'
+schema = 'tfp_mot'
+relocatable = false
